@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+artifacts/
+reports/
+logs/
+
+.ipynb_checkpoints/
+
+.vscode/
+
+.env
