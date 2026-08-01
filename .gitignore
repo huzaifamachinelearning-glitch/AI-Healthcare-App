@@ -1,13 +1,39 @@
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
 
-artifacts/
-reports/
-logs/
-
+# Jupyter
 .ipynb_checkpoints/
+*.ipynb
 
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+dist/
+build/
+
+# Logs
+*.log
+
+# VS Code
 .vscode/
 
-.env
+# Reports and notebooks
+Notebooks/
+reports/
+Images/
+tests/
+
+# Large model files
+pipeline.pkl
+
+# Operating system files
+.DS_Store
+Thumbs.db

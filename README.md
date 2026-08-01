@@ -35,18 +35,70 @@ The dataset used is a **custom synthetic dataset** built for demonstration:
 - Evaluation: 95–98% accuracy (train-test split 80:20)
 - Encoders and scaler saved using joblib
 
+# 🩺 AI Healthcare Assistant
+
+An AI-powered disease prediction system built using FastAPI, React, TypeScript, and Machine Learning.
+
 ---
 
-##  How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/AI-Healthcare-App.git
-   cd AI-Healthcare-App
+## Features
 
-##  Demo Screenshots
+- Disease prediction
+- Symptom analysis
+- BMI calculation
+- Patient information management
+- Risk assessment
+- Interactive user interface
+- REST API integration
 
-###  Disease Prediction Result
-![App Screenshot 1](Images/Input Image.png.png)
+---
 
-###  Medicine Suggestion Output
-![App Screenshot 2](Images/Output Image.png.png)
+## Tech Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+
+### Backend
+
+- FastAPI
+- Python
+
+### Machine Learning
+
+- Scikit-learn
+- Pandas
+- NumPy
+- Joblib
+
+---
+
+## Project Structure
+
+AI Healthcare App
+
+├── app
+
+├── frontend
+
+├── artifacts
+
+├── models
+
+├── configs
+
+├── docs
+
+└── data
+
+---
+
+## Installation
+
+### Backend
+
+```bash
+pip install -r requirements.txt
+uvicorn app.main:app --reload
